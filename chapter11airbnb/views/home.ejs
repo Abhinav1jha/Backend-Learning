@@ -1,0 +1,22 @@
+<%-include('partials/head')%>
+
+  </head>
+  <body>
+    <%-include('partials/header')%>
+    <!-- partails include krne ke liye repetitive code nhi likhna padta
+    -->
+  
+    <main class="container mx-auto bg-white shadow-lg rounded-lg p-8 mt-10 max-w-xl">
+      <h2 class="text-5xl text-gray-800 font-bold text-center mb-6">
+       Here are our registerd homes:
+       <ul>
+        <% registeredhomes.forEach(home=>{%>
+           <li>
+            <%=home.housename%>
+           </li>
+        <%})%>
+       </ul>
+      </h2>
+    </main>
+  </body>
+</html>
